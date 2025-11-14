@@ -1,0 +1,15 @@
+body {
+    margin: 0;
+    background: #444444;
+    min-height: 900px;
+    min-width: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+canvas {
+    background: #000000;
+    border: 5px solid #ffffff;
+    width: 900px;
+    height: 600px
+}
